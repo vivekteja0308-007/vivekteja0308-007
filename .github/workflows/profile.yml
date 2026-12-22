@@ -1,0 +1,83 @@
+name: Refresh profile assets
+
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.repository == 'vivekteja0308-007/vivekteja0308-007' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Generate Pac-Man
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: vivekteja0308-007
+          github_token: ${{ github.token }}
+      - name: Generate snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: vivekteja0308-007
+          github_token: ${{ github.token }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23c8243f
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23ff4059&color_dots=%230b1422,%23153959,%23276e98,%233daddc,%2375deff
+      - name: Generate public profile metrics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/metrics.py
+      - name: Verify generated assets
+        run: python3 scripts/validate.py dist
+      - name: Upload verified assets
+        uses: actions/upload-artifact@v4
+        with:
+          name: profile-assets
+          path: |
+            dist/metrics.svg
+            dist/pacman-contribution-graph.svg
+            dist/pacman-contribution-graph-dark.svg
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg
+          if-no-files-found: error
+          retention-days: 1
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: profile-assets
+          path: generated
+      - name: Publish only verified SVG files
+        run: |
+          set -eu
+          python3 scripts/validate.py generated
+          mkdir -p assets/live
+          for name in metrics.svg pacman-contribution-graph.svg pacman-contribution-graph-dark.svg github-contribution-grid-snake.svg github-contribution-grid-snake-dark.svg; do
+            test ! -L "assets/live/$name"
+            cp -- "generated/$name" "assets/live/$name"
+            git add -- "assets/live/$name"
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile analytics and contribution animations"
+          git push origin HEAD:main

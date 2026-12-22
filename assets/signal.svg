@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 40" role="img" aria-label="Intelligence Lab · AI, full stack and cloud engineering">
+<defs><linearGradient id="a"><stop stop-color="#050b13"/><stop offset=".5" stop-color="#122b44"/><stop offset="1" stop-color="#050b13"/></linearGradient></defs>
+<rect width="1024" height="40" rx="7" fill="url(#a)" stroke="#243b50"/>
+<path d="M20 20H270 M754 20H1004" stroke="#1c4262" stroke-width="2"/>
+<path d="M20 20h65 M754 20h65" stroke="#ff334e" stroke-width="3" stroke-linecap="round" opacity=".85">
+<animateTransform attributeName="transform" type="translate" values="0 0;180 0;0 0" dur="5s" repeatCount="indefinite"/>
+</path>
+<text x="512" y="25" fill="#e1ecfa" font-family="monospace" font-size="14" text-anchor="middle" letter-spacing="2">INTELLIGENCE LAB  /  ENGINEERING &amp; RESEARCH</text>
+</svg>
