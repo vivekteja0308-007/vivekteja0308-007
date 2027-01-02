@@ -323,30 +323,32 @@ I believe in writing clean, scalable, and maintainable software while continuous
 # 📬 Connect With Me
 
 <p align="center">
+  <img src="./assets/collaboration-gateway.gif" width="100%" alt="A 3D VT collaboration portal with illuminated pathways to GitHub, LinkedIn, portfolio, and email"/>
+</p>
+
+[GitHub](https://github.com/vivekteja0308-007) · [LinkedIn](https://linkedin.com/in/vivek-teja-vt0777) · [Portfolio](https://vivekteja0308-007.github.io/) · [Email](mailto:vivekvt007@gmail.com) · [DSA practice](https://github.com/vivekteja0308-007/leetcode-dsa-practice)
+
+<p align="center">
 
 <a href="https://github.com/vivekteja0308-007">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="#">
+<a href="https://linkedin.com/in/vivek-teja-vt0777">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="#">
+<a href="https://vivekteja0308-007.github.io/">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
 </a>
 
-<a href="mailto:your-email@example.com">
+<a href="mailto:vivekvt007@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 
-<a href="#">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode (account link not provided)"/>
 
-<a href="#">
-<img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
+<img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank (account link not provided)"/>
 
 </p>
 
