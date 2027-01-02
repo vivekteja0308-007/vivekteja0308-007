@@ -179,6 +179,7 @@ A collection of optimized Data Structures & Algorithms implementations emphasizi
     <img src="https://vivekteja0308-007.github.io/certificates/cover.svg" width="340" alt="The Achievement Vault — Vivek Teja Ravula"/>
   </a>
 </div>
+<p align="center"><a name="achievement-vault"></a><a href="https://vivekteja0308-007.github.io/certificates/"><strong>OPEN TO VIEW ↗</strong></a></p>
 
 <br>🟢 Google Cloud & AI Certifications
 <br>🔵 Microsoft AI & Cloud Certifications
