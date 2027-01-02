@@ -58,6 +58,16 @@ Currently, I'm focused on developing AI-driven products, mastering advanced Data
 
 > *"Building intelligent software that creates real-world impact."*
 
+# 🧪 Engineering Intelligence Lab
+
+<p align="center">
+  <img src="./assets/engineering-intelligence-lab.gif" width="100%" alt="Five original 3D project exhibits explaining the intended workflows in Morvin-Axon, MindMate, NEXA, Solar Flare Forecasting and DSA practice"/>
+</p>
+
+<sub>Illustrative engineering models; project evidence is identified in each exhibit.</sub>
+
+[NEXA — documented project](https://github.com/vivekteja0308-007/nexa-ai) · [DSA — public practice code](https://github.com/vivekteja0308-007/leetcode-dsa-practice)
+
 # 🚀 Featured Projects
 
 <table>
@@ -256,7 +266,7 @@ A collection of optimized Data Structures & Algorithms implementations emphasizi
 # 🧬 Evolution Timeline
 
 <p align="center">
-  <img src="./assets/evolution-network.gif" width="100%" alt="Six verified engineering milestones in a connected 3D architectural network with animated light pathways"/>
+  <img src="./assets/evolution-symbols.gif" width="100%" alt="Six verified engineering milestones represented by distinct 3D objects connected to a central VT processor by animated light pathways"/>
 </p>
 
 <sub>Selected milestone evidence (GitHub commits):</sub>

@@ -1,0 +1,44 @@
+[
+  {
+    "date": "2026-06-26",
+    "title": "NEXA",
+    "domain": "AI agents",
+    "event": "Repository initialized",
+    "url": "https://github.com/vivekteja0308-007/nexa-ai/commit/6eae61dc00ae2ebde903f821b499df93af0993c9"
+  },
+  {
+    "date": "2026-06-30",
+    "title": "DSA Practice",
+    "domain": "Algorithms",
+    "event": "Two Sum implementation",
+    "url": "https://github.com/vivekteja0308-007/leetcode-dsa-practice/commit/450b21b49f6e0fda4bb672d366de084cc12feb9d"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Portfolio",
+    "domain": "Web engineering",
+    "event": "First website files uploaded",
+    "url": "https://github.com/vivekteja0308-007/vivekteja0308-007.github.io/commit/e9507afeaaae68fbfc018b20afdc02125acc2205"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "YouTube Engine",
+    "domain": "AI automation",
+    "event": "Initial open-source release",
+    "url": "https://github.com/vivekteja0308-007/YouTube-Automation-Engine/commit/bd3a01e5a6d9833753dac4a06f5f63c34e7c896c"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Achievement Vault",
+    "domain": "Credential design",
+    "event": "Interactive vault published",
+    "url": "https://github.com/vivekteja0308-007/vivekteja0308-007.github.io/commit/3dac5bc0dd59d9f70a4eed0cfbc2001b69f7ff18"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Activity City",
+    "domain": "Data visualization",
+    "event": "Rendered 3D city upgrade",
+    "url": "https://github.com/vivekteja0308-007/vivekteja0308-007/commit/e8beae96b9bdf3d54b84f761cac1ef28bb402e90"
+  }
+]
