@@ -256,7 +256,7 @@ A collection of optimized Data Structures & Algorithms implementations emphasizi
 # 🧬 Evolution Timeline
 
 <p align="center">
-  <img src="./assets/evolution-timeline.gif" width="100%" alt="Six selected engineering milestones from June 2026 to January 2027, with chronological animated path and 3D sculptures"/>
+  <img src="./assets/evolution-network.gif" width="100%" alt="Six verified engineering milestones in a connected 3D architectural network with animated light pathways"/>
 </p>
 
 <sub>Selected milestone evidence (GitHub commits):</sub>
