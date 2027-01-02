@@ -253,6 +253,16 @@ A collection of optimized Data Structures & Algorithms implementations emphasizi
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vivekteja0308-007&theme=tokyonight"/>
 </p>
 
+# 🧬 Evolution Timeline
+
+<p align="center">
+  <img src="./assets/evolution-timeline.gif" width="100%" alt="Six selected engineering milestones from June 2026 to January 2027, with chronological animated path and 3D sculptures"/>
+</p>
+
+<sub>Selected milestone evidence (GitHub commits):</sub>
+
+[NEXA](https://github.com/vivekteja0308-007/nexa-ai/commit/6eae61dc00ae2ebde903f821b499df93af0993c9) · [DSA Practice](https://github.com/vivekteja0308-007/leetcode-dsa-practice/commit/450b21b49f6e0fda4bb672d366de084cc12feb9d) · [Portfolio](https://github.com/vivekteja0308-007/vivekteja0308-007.github.io/commit/e9507afeaaae68fbfc018b20afdc02125acc2205) · [YouTube Engine](https://github.com/vivekteja0308-007/YouTube-Automation-Engine/commit/bd3a01e5a6d9833753dac4a06f5f63c34e7c896c) · [Achievement Vault](https://github.com/vivekteja0308-007/vivekteja0308-007.github.io/commit/3dac5bc0dd59d9f70a4eed0cfbc2001b69f7ff18) · [Activity City](https://github.com/vivekteja0308-007/vivekteja0308-007/commit/e8beae96b9bdf3d54b84f761cac1ef28bb402e90)
+
 # 🗺️ 2026 Roadmap
 
 <table>
