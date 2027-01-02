@@ -1,21 +1,17 @@
 name: Engineering Activity City
-
 on:
   workflow_dispatch:
   schedule:
     - cron: '17 3 * * *'
-
 permissions:
   contents: write
-
 concurrency:
   group: engineering-activity-city-${{ github.repository }}
   cancel-in-progress: false
-
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 30
     steps:
       - name: Checkout profile
         uses: actions/checkout@v4
@@ -25,11 +21,29 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/engineering_activity_city.py --live --user "${{ github.repository_owner }}"
-      - name: Validate generated SVG
+      - name: Validate calendar and SVG
         run: python3 -m unittest discover -s scripts -p 'test_engineering_activity_city.py'
-      - name: Commit refreshed assets only
+      - name: Decide whether the model needs rebuilding
+        id: changes
         run: |
-          git add -- assets/engineering-activity-city.svg assets/engineering-activity-city.json
+          if git diff --quiet -- assets/engineering-activity-city.json && test -s assets/engineering-activity-city.gif; then
+            echo "render=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "render=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Install render tools
+        if: steps.changes.outputs.render == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y blender python3-pil fonts-dejavu-core
+      - name: Render the full architectural model and loop
+        if: steps.changes.outputs.render == 'true'
+        run: |
+          blender -b -t 4 --python-exit-code 1 -P scripts/render_activity_city_3d.py -- assets/engineering-activity-city.json "$RUNNER_TEMP/city-frames" 24 720 16
+          python3 scripts/compose_activity_city.py --data assets/engineering-activity-city.json --frames "$RUNNER_TEMP/city-frames" --gif assets/engineering-activity-city.gif --width 960
+      - name: Publish refreshed assets only
+        run: |
+          git add -- assets/engineering-activity-city.svg assets/engineering-activity-city.json assets/engineering-activity-city.gif
           if git diff --cached --quiet; then
             echo "No data change."
             exit 0
