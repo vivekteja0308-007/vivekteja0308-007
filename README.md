@@ -1,211 +1,183 @@
 <div align="center">
-
-<a href="https://github.com/vivekteja0308-007/vivekteja0308-007.github.io"><img src="assets/hero.webp" width="100%" alt="Vivek Teja — AI engineer and full-stack developer"></a>
-
+<img src="assets/prism/hero.svg" width="100%" alt="Vivek Teja Ravula — prismatic glass architecture over luminous water">
 </div>
-
-<table>
-<tr>
-<td width="56%" valign="middle">
 
 # Vivek Teja Ravula
 
-### AI engineering · Full-stack development
+**AI engineering · Full-stack development · Intelligent systems**
 
-I build intelligent software that combines autonomous reasoning, human-centered interfaces and scalable engineering. I am exploring agentic systems, machine learning, cloud-native applications and high-performance algorithms.
+Computer Science & Engineering undergraduate in Hyderabad, exploring AI agents, human-centered experiences, scalable software and cloud engineering. I build to solve meaningful problems—and learn by turning ideas into working systems.
+
+<div align="center">
+
+[Explore projects](#the-project-museum) · [Engineering toolkit](#the-skill-constellation) · [Open certificate book](#the-certificate-book) · [GitHub activity](#the-open-source-observatory) · [Roadmap](#the-road-ahead)
 
 [GitHub](https://github.com/vivekteja0308-007) · [LinkedIn](https://linkedin.com/in/vivek-teja-vt0777) · [Portfolio source](https://github.com/vivekteja0308-007/vivekteja0308-007.github.io) · [Email](mailto:vivekvt007@gmail.com)
 
-**Hyderabad, India** · B.Tech Computer Science & Engineering
-
-</td>
-<td width="44%" align="center"><img src="assets/omega/reactor.gif" width="100%" alt="Cinematic concept animation of a crimson intelligence reactor in a blue titanium research facility"></td>
-</tr>
-</table>
-
-<div align="center">
-<a href="#engineering-projects">Projects</a> · <a href="#engineering-toolkit">Toolkit</a> · <a href="#credentials-and-achievements">Credentials</a> · <a href="#open-source-activity">GitHub activity</a> · <a href="#engineering-roadmap">Roadmap</a>
 </div>
 
-> Building intelligent software that creates real-world impact.
+## The project museum
 
-## Engineering projects
+<img src="assets/prism/gallery.webp" width="100%" alt="Five jewel-toned architectural pavilions in an ivory museum, reflected in water">
 
-<table><tr><td width="42%"><img src="assets/omega/architecture.gif" width="100%" alt="Animated concept artwork of interconnected architectural compute modules"></td><td width="58%" valign="middle"><h3>Engineering the connected system</h3>From user intent to agent reasoning, reliable services, data and an intuitive interface. The visual is an artistic concept; the projects below provide the actual context and evidence.</td></tr></table>
+### Morvin-Axon — Emergent multi-agent intelligence
 
-### Morvin-Axon — emergent multi-agent intelligence
+<img src="assets/prism/morvin.svg" width="100%" alt="Animated conceptual network: intent, reasoning, specialists, verification, response">
 
-<img src="assets/morvin-axon.webp" width="100%" alt="Morvin-Axon visual concept — collaborative AI organization">
-
-Research exploration into AI organizations that evolve their roles and collaborative relationships before solving a task.
-
-<img src="assets/omega/agents.svg" width="100%" alt="Conceptual multi-agent system: request, planner, specialist agents, verification and response">
-
-*Illustrative architecture, not a benchmark or a claim of deployed implementation.*
+Explores AI organizations that evolve roles and relationships before solving a task. The diagram illustrates the conceptual system, not measured performance or a deployed implementation.
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/vivekteja0308-007/mindmate"><img src="assets/mindmate.webp" width="100%" alt="MindMate AI mood companion"></a>
+<td width="50%" valign="top"><a href="https://github.com/vivekteja0308-007/mindmate"><img src="assets/prism/mindmate.svg" width="100%" alt="MindMate animated ripples"></a>
 <h3>MindMate</h3>
-AI mood companion exploring conversations, journaling, personalized insights, mood analytics, authentication, responsive design and cloud deployment.
-<br><a href="https://github.com/vivekteja0308-007/mindmate">Repository</a>
+AI-powered mood companion exploring personalized conversation, journaling, mood analytics, authentication and responsive cloud-enabled experiences.
+<br><a href="https://github.com/vivekteja0308-007/mindmate">Explore repository</a>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/vivekteja0308-007/nexa-ai"><img src="assets/nexa.webp" width="100%" alt="NEXA multi-agent AI"></a>
+<td width="50%" valign="top"><a href="https://github.com/vivekteja0308-007/nexa-ai"><img src="assets/prism/nexa.svg" width="100%" alt="NEXA connected jewel-like compute modules"></a>
 <h3>NEXA</h3>
-Autonomous multi-agent platform for collaborative reasoning, LLM integration, task planning and intelligent decision-making.
-<br><a href="https://github.com/vivekteja0308-007/nexa-ai">Repository</a>
+Multi-agent AI for collaborative reasoning, intelligent task planning and LLM-powered decision support.
+<br><a href="https://github.com/vivekteja0308-007/nexa-ai">Explore repository</a>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/solar-flare.webp" width="100%" alt="Solar flare forecasting research">
+<td width="50%" valign="top"><img src="assets/prism/solar.svg" width="100%" alt="Solar forecasting illustration showing solar activity and a conceptual trace">
 <h3>Solar Flare Forecasting</h3>
-Space-weather research exploring time-series deep learning using Aditya-L1 X-ray observations for early solar activity prediction.
+Deep learning research exploring Aditya-L1 X-ray observations for early space-weather prediction. The graphic is illustrative, not observational data.
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/vivekteja0308-007/leetcode-dsa-practice"><img src="assets/dsa.webp" width="100%" alt="DSA optimization lab"></a>
+<td width="50%" valign="top"><a href="https://github.com/vivekteja0308-007/leetcode-dsa-practice"><img src="assets/prism/dsa.svg" width="100%" alt="Animated graph network representing algorithm exploration"></a>
 <h3>DSA Optimization Lab</h3>
-Data structures and algorithms with an emphasis on clean implementations, efficiency and competitive programming.
-<br><a href="https://github.com/vivekteja0308-007/leetcode-dsa-practice">Repository</a>
+Data structures, algorithms and performance-focused competitive programming practice.
+<br><a href="https://github.com/vivekteja0308-007/leetcode-dsa-practice">Explore repository</a>
 </td>
 </tr>
 </table>
 
-### Additional prototypes and experiments
-
-<img src="assets/omega/builds.svg" width="100%" alt="Conceptual workflows for gesture interfaces, media automation, hardware and intelligent assistants">
-
-| Project | Engineering focus |
-| :--- | :--- |
-| **GestureForge** | Real-time hand tracking with MediaPipe and Three.js for gesture-driven 3D interaction. |
-| **Pace** | Kaggle AI Agents Intensive capstone: tracking DSA and certification progress with agents. |
-| **Stadium GenAI Assistant** | Smart-stadium conversational AI, built around a hackathon theme. |
-| **Resume Roast Bot** | AI-assisted resume feedback for internship applications. |
-| **Jaundice Detector** | College hackathon prototype for Arduino-based sensing; team of four. |
-| **[YouTube Automation Engine](https://github.com/vivekteja0308-007/YouTube-Automation-Engine)** | Media-generation and production automation experiments. |
-
-The descriptions are from my existing profile and portfolio. Repository links are provided only for repositories identified in the public account; descriptions are not a guarantee of deployment or completion.
-
-## Engineering toolkit
-
-<img src="assets/toolkit.webp" width="100%" alt="Engineering toolkit — interconnected technical domains">
-
-<img src="assets/omega/toolkit.svg" width="100%" alt="Animated engineering system connecting data, intelligence, services, interfaces and deployment">
-
-| Domain | Technologies and interests |
-| :--- | :--- |
-| **AI & machine learning** | Python · TensorFlow · PyTorch · OpenCV · computer vision |
-| **Generative AI** | LLMs · RAG · agent design · multi-agent systems · Gemini API · OpenAI API · Groq API |
-| **Frontend** | React · Next.js · HTML5 · CSS3 · Tailwind CSS · Three.js · MediaPipe |
-| **Backend** | Node.js · Express · FastAPI · API integration |
-| **Data** | MongoDB · PostgreSQL · MySQL · SQL |
-| **Cloud & DevOps** | AWS · Google Cloud · Docker · GitHub Actions |
-| **Languages & problem solving** | Python · C · C++ · Java · DSA · system design |
-| **Tools & prototyping** | Git · VS Code · Postman · UML · ERD · Arduino |
-
-**Currently learning:** Large language models, retrieval-augmented generation, AI agents, MLOps, Kubernetes, cloud engineering and advanced algorithms.
-
-## Credentials and achievements
-
-<img src="assets/credentials.webp" width="100%" alt="Education and engineering credentials">
-
-| Education | Details |
-| :--- | :--- |
-| B.Tech, Computer Science & Engineering | Vardhaman College of Engineering, Hyderabad |
-
 <details open>
-<summary><b>Professional learning and certifications</b></summary>
+<summary><b>Innovation workshop — additional projects</b></summary>
 
-- Google Cloud & AI / Skills Boost
-- Microsoft AI & Cloud
-- Anthropic Academy — Claude 101, Claude Platform 101, Claude API, MCP Introduction, Claude Code 101
-- Kaggle 5-Day AI Agents Intensive
-- AI Agent Builder Workshop — BotCampus AI
-- India AI Prompt Challenge — portfolio-reported score 86/100
-- AWS Services Fundamentals — Simplilearn
-- GenAI Powered Data Analytics — Forage
-- Walmart Advanced Software Engineering — Forage
-- TCS iON Career Edge
-- Building AI Agents — Vardhaman College / IEEE
-- NASSCOM FutureSkills Prime — in progress
+| Project | Idea and implementation focus |
+| :--- | :--- |
+| **GestureForge** | Hand-driven drawing and 3D objects, using MediaPipe and Three.js. |
+| **Pace** | Multi-agent DSA and certification milestones — Kaggle AI Agents capstone. |
+| **Stadium GenAI Assistant** | Smart stadiums, PromptWars hackathon. |
+| **Resume Roast Bot** | AI feedback on computer science internship resumes. |
+| **Jaundice Detector** | Arduino sensing prototype, college hackathon team of four. |
+| **[YouTube Automation Engine](https://github.com/vivekteja0308-007/YouTube-Automation-Engine)** | Video creation and production automation experiments. |
 
-These are profile/portfolio-reported credentials; individual certification verification is pending.
+Project descriptions are based on my existing profile and portfolio. Public repository links are attached where available; implementation and deployment status are not independently certified.
 
 </details>
 
-### Open-source achievements
+## The skill constellation
 
-- **Pull Shark** — observed on the public GitHub profile.
-- Hackathons, college projects, technical events and continued open-source participation.
+<img src="assets/prism/skills.svg" width="100%" alt="Animated skill constellation linking AI, agents, frontend, backend, cloud and algorithms">
 
-[View native GitHub achievements](https://github.com/vivekteja0308-007?tab=achievements) · [View public repositories](https://github.com/vivekteja0308-007?tab=repositories)
+<details open>
+<summary><b>Explore the technology collection</b></summary>
 
-## Open-source activity
+| Domain | Technology |
+| :--- | :--- |
+| AI & ML | Python, TensorFlow, PyTorch, OpenCV |
+| Agentic AI | LLMs, RAG, AI agents, Gemini, OpenAI, Groq |
+| Frontend / vision | React, Next.js, HTML5, CSS3, Tailwind, Three.js, MediaPipe |
+| Backend | Node.js, Express, FastAPI, APIs |
+| Data | MongoDB, PostgreSQL, MySQL, SQL |
+| Cloud & DevOps | AWS, Google Cloud, Docker, GitHub Actions |
+| Algorithms & languages | C, C++, Python, Java, DSA, system design |
+| Engineering tools | Git, VS Code, Postman, UML, ERD, Arduino |
 
-<p align="center">
-<img src="assets/analytics-motion.gif" width="100%" alt="Decorative rendered three-dimensional analytics sculpture — not live statistics">
-</p>
+Currently learning advanced LLMs, multi-agent AI, RAG, MLOps, Kubernetes and cloud engineering.
 
-<img src="assets/live/metrics.svg" width="100%" alt="Public GitHub repository, follower and star counts; timestamp shown">
+</details>
 
-[Native GitHub contribution calendar](https://github.com/vivekteja0308-007#year-list-container) · [Repositories and language details](https://github.com/vivekteja0308-007?tab=repositories)
+## The certificate book
 
-The account metrics are generated from the GitHub API after successful workflow runs; no fabricated activity counts, ranks or trophies.
+<a href="certificates/README.md"><img src="assets/prism/book.webp" width="100%" alt="Open royal blue and gold archive book with blank ivory pages; click to open the credential index"></a>
 
-### Contribution arcade
+<div align="center">
+
+[**Open the full certificate book**](certificates/README.md)
+
+</div>
+
+<details open>
+<summary><b>Artificial intelligence & agent engineering</b></summary>
+
+- Anthropic Academy — Claude 101, Claude Platform 101, Building with Claude API, MCP Introduction, Claude Code 101
+- Kaggle 5-Day Generative AI / AI Agents Intensive
+- Building AI Agents — Vardhaman College / IEEE-SB-SMC
+- India AI Prompt Challenge — portfolio-reported 86/100
+- AI Agent Builder Workshop — BotCampus AI
+
+</details>
+<details>
+<summary><b>Cloud, industry and professional learning</b></summary>
+
+- Google Cloud Skills Boost — Generative AI badges
+- Microsoft AI & Cloud — profile-listed
+- AWS Services Fundamentals — Simplilearn SkillUp
+- GenAI Powered Data Analytics — Forage
+- Walmart Global Tech Advanced Software Engineering — Forage
+- TCS iON Career Edge — Introduction to Soft Skills
+- NASSCOM FutureSkills Prime — in progress
+
+</details>
+
+**Original certificate images and PDFs are not yet available in this repository.** The book contains an evidence index, not substitute certificates. When approved originals are supplied, each will appear in its own book chapter for direct viewing.
+
+**Education:** B.Tech, Computer Science & Engineering — Vardhaman College of Engineering, Hyderabad.
+
+## The open-source observatory
+
+<img src="assets/live/metrics.svg" width="100%" alt="Timestamped GitHub public metrics">
+
+**Native achievement:** Pull Shark, observed on the GitHub profile. [View achievement and contributions](https://github.com/vivekteja0308-007).
+
+<details open>
+<summary><b>Contribution garden — Pac-Man & Snake</b></summary>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/live/pacman-contribution-graph-dark.svg">
-<img src="assets/live/pacman-contribution-graph.svg" width="100%" alt="GitHub contribution Pac-Man">
+<img src="assets/live/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution history">
 </picture>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/live/github-contribution-grid-snake-dark.svg">
-<img src="assets/live/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake or explicit pending status">
+<img src="assets/live/github-contribution-grid-snake.svg" width="100%" alt="Snake contribution graph or explicit pending status">
 </picture>
 
-Both animations are updated together by a single workflow after approval and merge. A pending graphic means real data has not yet been generated.
+A combined workflow refreshes the graphs and GitHub API metrics after a successful run on the approved main branch. The snake is pending its first successful run. [Native contribution history](https://github.com/vivekteja0308-007) · [Repositories](https://github.com/vivekteja0308-007?tab=repositories)
 
-## Engineering roadmap
+</details>
 
-<img src="assets/roadmap.webp" width="100%" alt="Engineering roadmap — continuous research and growth">
+## The road ahead
 
-<img src="assets/omega/roadmap.svg" width="100%" alt="Animated 2027 roadmap from learning and prototyping through evaluation and deployment">
+<img src="assets/prism/roadmap.svg" width="100%" alt="Animated river of continuous engineering: learn, build, evaluate, deliver, iterate">
 
-### 2027 goals
+**2027 intentions**
 
-- [ ] Build and evaluate production-ready AI applications
-- [ ] Continue MindMate and NEXA development and validate their core workflows
-- [ ] Develop and evaluate solar-flare AI research
-- [ ] Complete advanced AI and cloud certifications
-- [ ] Strengthen DSA, system design, testing and engineering fundamentals
-- [ ] Contribute consistently to open source and work toward 500 GitHub contributions
-
-2026 goals are archived in the original README; unchecked goals do not imply they are already completed.
-
-## Developer philosophy
+- [ ] Build and evaluate production-ready AI applications.
+- [ ] Improve MindMate and NEXA, validate core functionality.
+- [ ] Explore solar-weather AI research.
+- [ ] Complete advanced certifications in AI and cloud.
+- [ ] Strengthen algorithms, system design, testing and security.
+- [ ] Contribute consistently to open source and work toward 500 GitHub contributions.
 
 > Great software solves meaningful problems with simplicity, intelligence and impact.
 
-I believe in clean, scalable and maintainable engineering; evidence-based verification; continuous learning; and sharing knowledge with the developer community.
-
-**Open to collaboration:** AI · generative AI · full-stack applications · research · hackathons · open source.
+**Open to collaboration:** AI, generative systems, full-stack applications, research, open source and hackathons.
 
 <div align="center">
-
-<img src="assets/footer.webp" width="100%" alt="Vivek Teja — thank you for exploring my work">
-
-[GitHub](https://github.com/vivekteja0308-007) · [LinkedIn](https://linkedin.com/in/vivek-teja-vt0777) · [DSA practice](https://github.com/vivekteja0308-007/leetcode-dsa-practice) · [Portfolio source](https://github.com/vivekteja0308-007/vivekteja0308-007.github.io) · [Email](mailto:vivekvt007@gmail.com)
-
+<a href="https://github.com/vivekteja0308-007"><img src="assets/prism/identity.svg" width="100%" alt="Vivek Teja — build intelligent systems, make meaningful impact"></a>
+<br>
+<a href="https://linkedin.com/in/vivek-teja-vt0777">LinkedIn</a> · <a href="mailto:vivekvt007@gmail.com">Email</a> · <a href="https://github.com/vivekteja0308-007">GitHub</a>
 </div>
 
 <details>
-<summary>Original profile and earlier design archive</summary>
+<summary>Design archive / previous profile</summary>
 
-The previous profile's content, banner, badge links, statistics widgets, roadmap and project descriptions are preserved in the [unmodified original README](archive/README-before-omega.md). The [V2.1 review README](archive/README-intelligence-lab-v2.1.md) is also preserved. Some earlier external statistics widgets may no longer load.
+Original contents are preserved, not deleted: [original README](archive/README-before-omega.md) · [Intelligence Lab V2.1](archive/README-intelligence-lab-v2.1.md) · [OMEGA cinematic edition](archive/README-omega-cinematic.md).
 
-<img src="banner.png" width="100%" alt="Original Vivek Teja profile banner">
+<img src="banner.png" width="100%" alt="Original profile banner">
 
 </details>

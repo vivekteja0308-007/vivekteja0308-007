@@ -1,0 +1,146 @@
+[
+  {
+    "id": "anthropic-claude-101",
+    "chapter": "ai",
+    "title": "Claude 101",
+    "issuer": "Anthropic Academy",
+    "status": "reported; original pending",
+    "file": null,
+    "public_approved": false
+  },
+  {
+    "id": "anthropic-platform",
+    "chapter": "ai",
+    "title": "Claude Platform 101",
+    "issuer": "Anthropic Academy",
+    "status": "reported; original pending",
+    "file": null,
+    "public_approved": false
+  },
+  {
+    "id": "anthropic-api",
+    "chapter": "ai",
+    "title": "Building with the Claude API",
+    "issuer": "Anthropic Academy",
+    "status": "reported; original pending",
+    "file": null,
+    "public_approved": false
+  },
+  {
+    "id": "anthropic-mcp",
+    "chapter": "ai",
+    "title": "MCP Introduction",
+    "issuer": "Anthropic Academy",
+    "status": "reported; original pending",
+    "file": null,
+    "public_approved": false
+  },
+  {
+    "id": "anthropic-code",
+    "chapter": "ai",
+    "title": "Claude Code 101",
+    "issuer": "Anthropic Academy",
+    "status": "reported; original pending",
+    "file": null,
+    "public_approved": false
+  },
+  {
+    "id": "kaggle-agents",
+    "chapter": "ai",
+    "title": "5-Day Generative AI / AI Agents Intensive",
+    "issuer": "Kaggle",
+    "status": "reported; original pending",
+    "file": null,
+    "public_approved": false
+  },
+  {
+    "id": "vardhaman-agents",
+    "chapter": "ai",
+    "title": "Building AI Agents",
+    "issuer": "Vardhaman College / IEEE-SB-SMC",
+    "status": "reported; original pending",
+    "file": null,
+    "public_approved": false
+  },
+  {
+    "id": "india-ai-prompt",
+    "chapter": "ai",
+    "title": "India AI Prompt Challenge (86/100 reported)",
+    "issuer": "India AI Prompt Challenge",
+    "status": "reported; original pending",
+    "file": null,
+    "public_approved": false
+  },
+  {
+    "id": "botcampus",
+    "chapter": "ai",
+    "title": "AI Agent Builder Workshop",
+    "issuer": "BotCampus AI",
+    "status": "reported; original pending",
+    "file": null,
+    "public_approved": false
+  },
+  {
+    "id": "google-cloud",
+    "chapter": "cloud",
+    "title": "Generative AI badges",
+    "issuer": "Google Cloud Skills Boost",
+    "status": "reported; original pending",
+    "file": null,
+    "public_approved": false
+  },
+  {
+    "id": "microsoft",
+    "chapter": "cloud",
+    "title": "AI & Cloud",
+    "issuer": "Microsoft (profile-listed)",
+    "status": "reported; original pending",
+    "file": null,
+    "public_approved": false
+  },
+  {
+    "id": "aws",
+    "chapter": "cloud",
+    "title": "AWS Services Fundamentals",
+    "issuer": "Simplilearn SkillUp",
+    "status": "reported; original pending",
+    "file": null,
+    "public_approved": false
+  },
+  {
+    "id": "forage-genai",
+    "chapter": "career",
+    "title": "GenAI Powered Data Analytics",
+    "issuer": "Forage",
+    "status": "reported; original pending",
+    "file": null,
+    "public_approved": false
+  },
+  {
+    "id": "forage-walmart",
+    "chapter": "career",
+    "title": "Advanced Software Engineering",
+    "issuer": "Walmart Global Tech / Forage",
+    "status": "reported; original pending",
+    "file": null,
+    "public_approved": false
+  },
+  {
+    "id": "tcs-ion",
+    "chapter": "career",
+    "title": "Introduction to Soft Skills",
+    "issuer": "TCS iON Career Edge",
+    "status": "reported; original pending",
+    "file": null,
+    "public_approved": false
+  },
+  {
+    "id": "nasscom",
+    "chapter": "career",
+    "title": "FutureSkills Prime (in progress)",
+    "issuer": "NASSCOM",
+    "status": "in progress",
+    "file": null,
+    "public_approved": false
+  }
+]

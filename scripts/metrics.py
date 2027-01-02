@@ -39,10 +39,12 @@ def collect():
 
 def render(values, timestamp):
     items = ""
+    colors = ["#3ccbe0", "#a78bfa", "#e4b96b"]
     for i, (label, value) in enumerate(values.items()):
         x = 38 + i * 332
-        items += f'<g transform="translate({x} 76)"><rect width="284" height="103" rx="12" fill="#0c1828" stroke="#273f56"/><text x="20" y="28" fill="#9ab7cd" font-size="14">{html.escape(label)}</text><text x="20" y="75" fill="#e8f3ff" font-size="38" font-weight="bold">{int(value):,}</text><path d="M246 24h16" stroke="#ff4059" stroke-width="3"/></g>'
-    return f'<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="230" viewBox="0 0 1024 230" role="img" aria-label="Public GitHub account metrics"><rect x="1" y="1" width="1022" height="228" rx="16" fill="#07101b" stroke="#29445f"/><g font-family="Arial,sans-serif"><text x="38" y="39" fill="#6ecbff" font-size="18" font-weight="bold" letter-spacing="2">PUBLIC GITHUB METRICS</text>{items}<text x="38" y="210" fill="#a1b9cc" font-size="13">Updated {html.escape(timestamp)} UTC · Public repositories only</text></g></svg>'
+        c = colors[i % len(colors)]
+        items += f'<g transform="translate({x} 76)"><path d="M0 12L15 0H284L269 12Z" fill="{c}" fill-opacity=".55"/><path d="M269 12L284 0V98L269 110Z" fill="{c}" fill-opacity=".33"/><rect y="12" width="269" height="98" rx="10" fill="#ffffff" fill-opacity=".70" stroke="#9aadd0"/><text x="20" y="42" fill="#253d75" font-size="15">{html.escape(label)}</text><text x="20" y="91" fill="#122354" font-size="40" font-weight="bold">{int(value):,}</text><path d="M228 35h20" stroke="{c}" stroke-width="4"/></g>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="230" viewBox="0 0 1024 230" role="img" aria-label="Public GitHub account metrics"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e4f7fc"/><stop offset=".5" stop-color="#f8f6ff"/><stop offset="1" stop-color="#eddcf9"/></linearGradient></defs><rect x="1" y="1" width="1022" height="228" rx="20" fill="url(#bg)" stroke="#aec4de"/><g font-family="Arial,sans-serif"><text x="38" y="39" fill="#263e70" font-size="23" font-weight="bold">Public GitHub metrics</text>{items}<text x="38" y="209" fill="#455d83" font-size="13">Updated {html.escape(timestamp)} UTC · Public repositories only</text></g></svg>'
 
 def main():
     target = Path("dist/metrics.svg")
