@@ -174,6 +174,12 @@ A collection of optimized Data Structures & Algorithms implementations emphasizi
 
 ### 🎓 Professional Certifications
 
+<div align="center">
+  <a href="https://vivekteja0308-007.github.io/certificates/">
+    <img src="https://vivekteja0308-007.github.io/certificates/cover.svg" width="340" alt="The Achievement Vault — Vivek Teja Ravula"/>
+  </a>
+</div>
+
 <br>🟢 Google Cloud & AI Certifications
 <br>🔵 Microsoft AI & Cloud Certifications
 <br>🟣 TCS iON Career Edge Certifications
