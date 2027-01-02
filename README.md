@@ -1,235 +1,211 @@
 <div align="center">
-<img src="assets/hero.webp" width="100%" alt="Vivek Teja · AI Engineer / Full Stack Developer · Building intelligent systems."/>
-<img src="assets/signal.svg" width="100%" alt="Intelligence Lab · Engineering and research"/>
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=21&duration=3500&pause=1000&color=65C9FF&center=true&vCenter=true&width=1024&lines=AI+Engineer;Full+Stack+Developer;Generative+AI+Explorer;Building+Intelligent+Software;Always+Learning+Something+New" alt="AI Engineer, Full Stack Developer, Generative AI Explorer, Building Intelligent Software, Always Learning Something New"/>
-<p>
-<a href="https://github.com/vivekteja0308-007"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=vivekteja0308-007&amp;label=PROFILE+VIEWS&amp;color=152e4b&amp;style=flat-square"/></a>
-<a href="https://github.com/vivekteja0308-007?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/vivekteja0308-007?style=flat-square&amp;label=FOLLOWERS&amp;color=214d77"/></a>
-<a href="https://github.com/vivekteja0308-007?tab=repositories"><img alt="Repository stars" src="https://img.shields.io/github/stars/vivekteja0308-007?affiliations=OWNER&amp;style=flat-square&amp;label=STARS&amp;color=c8243f"/></a>
-</p>
+
+<a href="https://github.com/vivekteja0308-007/vivekteja0308-007.github.io"><img src="assets/hero.webp" width="100%" alt="Vivek Teja — AI engineer and full-stack developer"></a>
+
 </div>
 
-## Engineering intelligent software for the future
+<table>
+<tr>
+<td width="56%" valign="middle">
 
-I'm **Vivek Teja**, an AI-focused full stack developer building intelligent applications, scalable software and cloud-native solutions. I'm especially interested in how AI agents reason, collaborate and adapt to complex tasks.
+# Vivek Teja Ravula
 
-**Focus:** Artificial intelligence · Generative AI & LLMs · Full stack engineering · Cloud · High-performance algorithms
+### AI engineering · Full-stack development
 
-<p align="center">
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="assets/core-still.webp"/>
-<img src="assets/core-motion.gif" width="100%" alt="A physically rendered titanium intelligence core with rotating gimbals and red and blue light."/>
-</picture>
-</p>
+I build intelligent software that combines autonomous reasoning, human-centered interfaces and scalable engineering. I am exploring agentic systems, machine learning, cloud-native applications and high-performance algorithms.
 
-## Flagship project
+[GitHub](https://github.com/vivekteja0308-007) · [LinkedIn](https://linkedin.com/in/vivek-teja-vt0777) · [Portfolio source](https://github.com/vivekteja0308-007/vivekteja0308-007.github.io) · [Email](mailto:vivekvt007@gmail.com)
 
-<img src="assets/morvin-axon.webp" width="100%" alt="Morvin-Axon · Multi-agent intelligence"/>
+**Hyderabad, India** · B.Tech Computer Science & Engineering
 
-**Morvin-Axon** explores emergent multi-agent intelligence, where AI organizations evolve their roles and working relationships before they solve a task. The project investigates collaborative reasoning, adaptation and intelligent decision-making.
+</td>
+<td width="44%" align="center"><img src="assets/omega/reactor.gif" width="100%" alt="Cinematic concept animation of a crimson intelligence reactor in a blue titanium research facility"></td>
+</tr>
+</table>
 
-## Selected projects
+<div align="center">
+<a href="#engineering-projects">Projects</a> · <a href="#engineering-toolkit">Toolkit</a> · <a href="#credentials-and-achievements">Credentials</a> · <a href="#open-source-activity">GitHub activity</a> · <a href="#engineering-roadmap">Roadmap</a>
+</div>
+
+> Building intelligent software that creates real-world impact.
+
+## Engineering projects
+
+<table><tr><td width="42%"><img src="assets/omega/architecture.gif" width="100%" alt="Animated concept artwork of interconnected architectural compute modules"></td><td width="58%" valign="middle"><h3>Engineering the connected system</h3>From user intent to agent reasoning, reliable services, data and an intuitive interface. The visual is an artistic concept; the projects below provide the actual context and evidence.</td></tr></table>
+
+### Morvin-Axon — emergent multi-agent intelligence
+
+<img src="assets/morvin-axon.webp" width="100%" alt="Morvin-Axon visual concept — collaborative AI organization">
+
+Research exploration into AI organizations that evolve their roles and collaborative relationships before solving a task.
+
+<img src="assets/omega/agents.svg" width="100%" alt="Conceptual multi-agent system: request, planner, specialist agents, verification and response">
+
+*Illustrative architecture, not a benchmark or a claim of deployed implementation.*
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/vivekteja0308-007/mindmate"><img src="assets/mindmate.webp" width="100%" alt="MindMate"/></a>
-<b>MindMate</b><br/>
-AI-powered mood companion with personalized conversations, emotional support and mood insights.
-<ul><li>AI conversations and mood analytics</li><li>Secure authentication and cloud deployment</li><li>Responsive experience, journaling and community features</li></ul>
-<a href="https://github.com/vivekteja0308-007/mindmate">Explore repository →</a>
+<a href="https://github.com/vivekteja0308-007/mindmate"><img src="assets/mindmate.webp" width="100%" alt="MindMate AI mood companion"></a>
+<h3>MindMate</h3>
+AI mood companion exploring conversations, journaling, personalized insights, mood analytics, authentication, responsive design and cloud deployment.
+<br><a href="https://github.com/vivekteja0308-007/mindmate">Repository</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/vivekteja0308-007/nexa-ai"><img src="assets/nexa.webp" width="100%" alt="NEXA"/></a>
-<b>NEXA</b><br/>
-Autonomous multi-agent AI platform for collaborative reasoning and intelligent decision-making.
-<ul><li>Multi-agent architecture and LLM integration</li><li>Intelligent task planning</li><li>Scalable full stack design</li></ul>
-<a href="https://github.com/vivekteja0308-007/nexa-ai">Explore repository →</a>
+<a href="https://github.com/vivekteja0308-007/nexa-ai"><img src="assets/nexa.webp" width="100%" alt="NEXA multi-agent AI"></a>
+<h3>NEXA</h3>
+Autonomous multi-agent platform for collaborative reasoning, LLM integration, task planning and intelligent decision-making.
+<br><a href="https://github.com/vivekteja0308-007/nexa-ai">Repository</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/solar-flare.webp" width="100%" alt="Solar Flare Forecasting"/>
-<b>Solar Flare Forecasting</b><br/>
-Deep learning research using Aditya-L1 X-ray observations to investigate early solar activity prediction.
-<ul><li>Space AI and space-weather research</li><li>Time-series forecasting</li><li>Deep learning and observational data</li></ul>
+<img src="assets/solar-flare.webp" width="100%" alt="Solar flare forecasting research">
+<h3>Solar Flare Forecasting</h3>
+Space-weather research exploring time-series deep learning using Aditya-L1 X-ray observations for early solar activity prediction.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/vivekteja0308-007/leetcode-dsa-practice"><img src="assets/dsa.webp" width="100%" alt="DSA Optimization Lab"/></a>
-<b>DSA Optimization Lab</b><br/>
-Optimized implementations of data structures and algorithms with a focus on clean code and performance.
-<ul><li>Time and space efficiency</li><li>Problem solving and competitive programming</li><li>Maintainable implementations</li></ul>
-<a href="https://github.com/vivekteja0308-007/leetcode-dsa-practice">Explore practice repository →</a>
+<a href="https://github.com/vivekteja0308-007/leetcode-dsa-practice"><img src="assets/dsa.webp" width="100%" alt="DSA optimization lab"></a>
+<h3>DSA Optimization Lab</h3>
+Data structures and algorithms with an emphasis on clean implementations, efficiency and competitive programming.
+<br><a href="https://github.com/vivekteja0308-007/leetcode-dsa-practice">Repository</a>
 </td>
 </tr>
 </table>
 
+### Additional prototypes and experiments
+
+<img src="assets/omega/builds.svg" width="100%" alt="Conceptual workflows for gesture interfaces, media automation, hardware and intelligent assistants">
+
+| Project | Engineering focus |
+| :--- | :--- |
+| **GestureForge** | Real-time hand tracking with MediaPipe and Three.js for gesture-driven 3D interaction. |
+| **Pace** | Kaggle AI Agents Intensive capstone: tracking DSA and certification progress with agents. |
+| **Stadium GenAI Assistant** | Smart-stadium conversational AI, built around a hackathon theme. |
+| **Resume Roast Bot** | AI-assisted resume feedback for internship applications. |
+| **Jaundice Detector** | College hackathon prototype for Arduino-based sensing; team of four. |
+| **[YouTube Automation Engine](https://github.com/vivekteja0308-007/YouTube-Automation-Engine)** | Media-generation and production automation experiments. |
+
+The descriptions are from my existing profile and portfolio. Repository links are provided only for repositories identified in the public account; descriptions are not a guarantee of deployment or completion.
+
 ## Engineering toolkit
 
-<img src="assets/toolkit.webp" width="100%" alt="Engineering — AI, software, cloud and algorithms"/>
+<img src="assets/toolkit.webp" width="100%" alt="Engineering toolkit — interconnected technical domains">
 
-<img src="assets/toolkit-grid.svg" width="100%" alt="Technology stack grouped into six engineering domains"/>
+<img src="assets/omega/toolkit.svg" width="100%" alt="Animated engineering system connecting data, intelligence, services, interfaces and deployment">
 
-<details>
-<summary>View full technology list</summary>
-
-
-| Domain | Technologies |
+| Domain | Technologies and interests |
 | :--- | :--- |
-| AI & machine learning | Python · TensorFlow · PyTorch · OpenCV |
-| Frontend | React · Next.js · HTML5 · CSS3 · Tailwind CSS |
-| Backend | Node.js · Express · FastAPI |
-| Databases | MongoDB · PostgreSQL · MySQL |
-| Cloud & DevOps | AWS · Google Cloud · Docker · GitHub Actions |
-| Tools | Git · VS Code · Postman |
+| **AI & machine learning** | Python · TensorFlow · PyTorch · OpenCV · computer vision |
+| **Generative AI** | LLMs · RAG · agent design · multi-agent systems · Gemini API · OpenAI API · Groq API |
+| **Frontend** | React · Next.js · HTML5 · CSS3 · Tailwind CSS · Three.js · MediaPipe |
+| **Backend** | Node.js · Express · FastAPI · API integration |
+| **Data** | MongoDB · PostgreSQL · MySQL · SQL |
+| **Cloud & DevOps** | AWS · Google Cloud · Docker · GitHub Actions |
+| **Languages & problem solving** | Python · C · C++ · Java · DSA · system design |
+| **Tools & prototyping** | Git · VS Code · Postman · UML · ERD · Arduino |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+**Currently learning:** Large language models, retrieval-augmented generation, AI agents, MLOps, Kubernetes, cloud engineering and advanced algorithms.
+
+## Credentials and achievements
+
+<img src="assets/credentials.webp" width="100%" alt="Education and engineering credentials">
+
+| Education | Details |
+| :--- | :--- |
+| B.Tech, Computer Science & Engineering | Vardhaman College of Engineering, Hyderabad |
+
+<details open>
+<summary><b>Professional learning and certifications</b></summary>
+
+- Google Cloud & AI / Skills Boost
+- Microsoft AI & Cloud
+- Anthropic Academy — Claude 101, Claude Platform 101, Claude API, MCP Introduction, Claude Code 101
+- Kaggle 5-Day AI Agents Intensive
+- AI Agent Builder Workshop — BotCampus AI
+- India AI Prompt Challenge — portfolio-reported score 86/100
+- AWS Services Fundamentals — Simplilearn
+- GenAI Powered Data Analytics — Forage
+- Walmart Advanced Software Engineering — Forage
+- TCS iON Career Edge
+- Building AI Agents — Vardhaman College / IEEE
+- NASSCOM FutureSkills Prime — in progress
+
+These are profile/portfolio-reported credentials; individual certification verification is pending.
 
 </details>
 
-### Currently learning
+### Open-source achievements
 
-Large language models (LLMs) · AI agents and multi-agent systems · Retrieval-augmented generation (RAG) · MLOps and production AI · Kubernetes and cloud computing
+- **Pull Shark** — observed on the public GitHub profile.
+- Hackathons, college projects, technical events and continued open-source participation.
 
-### Open to collaboration
+[View native GitHub achievements](https://github.com/vivekteja0308-007?tab=achievements) · [View public repositories](https://github.com/vivekteja0308-007?tab=repositories)
 
-Artificial intelligence · Generative AI · Full stack applications · Open source · Research and innovation · Hackathons
-
-## Certifications & achievements
-
-<img src="assets/credentials.webp" width="100%" alt="Achievements — certifications and professional development"/>
-
-<img src="assets/credentials-grid.svg" width="100%" alt="Google Cloud, Microsoft, TCS iON and NASSCOM professional development"/>
-
-<details>
-<summary>View certification details</summary>
-
-
-| Program | Status |
-| :--- | :--- |
-| Google Cloud & AI certifications | Listed in professional credentials |
-| Microsoft AI & Cloud certifications | Listed in professional credentials |
-| TCS iON Career Edge certifications | Listed in professional credentials |
-| NASSCOM FutureSkills Prime certifications | In progress |
-
-</details>
-
-### Highlights
-
-- Building AI-powered applications with real-world impact.
-- Exploring generative AI, LLMs and multi-agent systems.
-- Researching AI solutions for space-weather forecasting.
-- Focusing on scalable engineering and algorithm optimization.
-- Participating in hackathons, technical events and open-source initiatives.
-
-## GitHub analytics
-
-<img src="assets/analytics.webp" width="100%" alt="GitHub analytics — live engineering activity"/>
+## Open-source activity
 
 <p align="center">
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="assets/analytics-still.webp"/>
-<img src="assets/analytics-motion.gif" width="100%" alt="Animated three-dimensional analytics sculpture — decorative illustration, live metrics below."/>
-</picture>
+<img src="assets/analytics-motion.gif" width="100%" alt="Decorative rendered three-dimensional analytics sculpture — not live statistics">
 </p>
 
-<div align="center">
-<img src="assets/live/metrics.svg" width="100%" alt="Public GitHub metrics"/>
-<img src="https://github-readme-stats.vercel.app/api?username=vivekteja0308-007&amp;show_icons=true&amp;hide_border=true&amp;bg_color=070D17&amp;title_color=65C9FF&amp;text_color=E0EBF8&amp;icon_color=FF4059&amp;rank_icon=github" width="49%" alt="GitHub statistics"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekteja0308-007&amp;layout=compact&amp;hide_border=true&amp;bg_color=070D17&amp;title_color=65C9FF&amp;text_color=E0EBF8" width="49%" alt="Most used languages"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=vivekteja0308-007&amp;theme=tokyonight&amp;hide_border=true&amp;background=070D17&amp;ring=FF4059&amp;fire=FF4059&amp;currStreakLabel=65C9FF" width="75%" alt="GitHub streak"/>
-</div>
+<img src="assets/live/metrics.svg" width="100%" alt="Public GitHub repository, follower and star counts; timestamp shown">
 
-### GitHub trophies
+[Native GitHub contribution calendar](https://github.com/vivekteja0308-007#year-list-container) · [Repositories and language details](https://github.com/vivekteja0308-007?tab=repositories)
 
-<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=vivekteja0308-007&amp;theme=tokyonight&amp;no-frame=true&amp;no-bg=true&amp;margin-w=10" alt="GitHub trophies"/></p>
+The account metrics are generated from the GitHub API after successful workflow runs; no fabricated activity counts, ranks or trophies.
 
-## Contribution arcade
+### Contribution arcade
 
-<img src="assets/arcade.webp" width="100%" alt="Contribution arcade — Pac-Man, Snake and activity graphs"/>
-
-### Pac-Man contribution graph
-
-<p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/live/pacman-contribution-graph-dark.svg"/>
-<img src="assets/live/pacman-contribution-graph.svg" width="100%" alt="Animated Pac-Man contribution graph"/>
+<source media="(prefers-color-scheme: dark)" srcset="assets/live/pacman-contribution-graph-dark.svg">
+<img src="assets/live/pacman-contribution-graph.svg" width="100%" alt="GitHub contribution Pac-Man">
 </picture>
-</p>
 
-### Contribution snake
-
-<p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/live/github-contribution-grid-snake-dark.svg"/>
-<img src="assets/live/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake"/>
+<source media="(prefers-color-scheme: dark)" srcset="assets/live/github-contribution-grid-snake-dark.svg">
+<img src="assets/live/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake or explicit pending status">
 </picture>
-</p>
 
-### Activity graph
-
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=vivekteja0308-007&amp;bg_color=070d17&amp;color=8bdcff&amp;line=fa4057&amp;point=ffffff&amp;hide_border=true&amp;area=true" width="100%" alt="Contribution activity graph"/></p>
-
-### Profile summary
-
-<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vivekteja0308-007&amp;theme=tokyonight" width="100%" alt="GitHub profile summary"/></p>
+Both animations are updated together by a single workflow after approval and merge. A pending graphic means real data has not yet been generated.
 
 ## Engineering roadmap
 
-<img src="assets/roadmap.webp" width="100%" alt="Engineering roadmap — continuous learning and exploration"/>
+<img src="assets/roadmap.webp" width="100%" alt="Engineering roadmap — continuous research and growth">
 
-<img src="assets/roadmap-grid.svg" width="100%" alt="Engineering goals and missions for 2026"/>
+<img src="assets/omega/roadmap.svg" width="100%" alt="Animated 2027 roadmap from learning and prototyping through evaluation and deployment">
 
-<details>
-<summary>View full roadmap</summary>
+### 2027 goals
 
+- [ ] Build and evaluate production-ready AI applications
+- [ ] Continue MindMate and NEXA development and validate their core workflows
+- [ ] Develop and evaluate solar-flare AI research
+- [ ] Complete advanced AI and cloud certifications
+- [ ] Strengthen DSA, system design, testing and engineering fundamentals
+- [ ] Contribute consistently to open source and work toward 500 GitHub contributions
 
-| Current mission | 2026 targets |
-| :--- | :--- |
-| Build production-ready AI applications | Launch MindMate v1.0 |
-| Master LLMs and multi-agent systems | Complete NEXA MVP |
-| Develop AI and cloud engineering skills | Publish solar flare AI research |
-| Strengthen DSA and system design | Earn advanced AI and cloud certifications |
-| Contribute consistently to open source | Reach 500+ GitHub contributions and build a premium developer portfolio |
-
-</details>
+2026 goals are archived in the original README; unchecked goals do not imply they are already completed.
 
 ## Developer philosophy
 
 > Great software solves meaningful problems with simplicity, intelligence and impact.
 
-I believe in clean, scalable, maintainable engineering, continuous learning and sharing knowledge with the developer community.
+I believe in clean, scalable and maintainable engineering; evidence-based verification; continuous learning; and sharing knowledge with the developer community.
 
-> Building intelligent software that creates real-world impact.
-
-## Connect
-
-[GitHub](https://github.com/vivekteja0308-007) · [Repositories](https://github.com/vivekteja0308-007?tab=repositories) · [Portfolio source](https://github.com/vivekteja0308-007/vivekteja0308-007.github.io)
-
-If you like my work, consider following me and exploring my repositories. Let’s build the future with AI.
+**Open to collaboration:** AI · generative AI · full-stack applications · research · hackathons · open source.
 
 <div align="center">
-<img src="assets/signal.svg" width="100%" alt="Intelligence Lab · Engineering and research"/>
-<img src="assets/footer.webp" width="100%" alt="Vivek Teja — thanks for exploring my work."/>
+
+<img src="assets/footer.webp" width="100%" alt="Vivek Teja — thank you for exploring my work">
+
+[GitHub](https://github.com/vivekteja0308-007) · [LinkedIn](https://linkedin.com/in/vivek-teja-vt0777) · [DSA practice](https://github.com/vivekteja0308-007/leetcode-dsa-practice) · [Portfolio source](https://github.com/vivekteja0308-007/vivekteja0308-007.github.io) · [Email](mailto:vivekvt007@gmail.com)
+
 </div>
+
+<details>
+<summary>Original profile and earlier design archive</summary>
+
+The previous profile's content, banner, badge links, statistics widgets, roadmap and project descriptions are preserved in the [unmodified original README](archive/README-before-omega.md). The [V2.1 review README](archive/README-intelligence-lab-v2.1.md) is also preserved. Some earlier external statistics widgets may no longer load.
+
+<img src="banner.png" width="100%" alt="Original Vivek Teja profile banner">
+
+</details>
