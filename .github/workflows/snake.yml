@@ -1,18 +1,19 @@
 name: generate animation
-
 on:
   schedule:
-    - cron: "0 */24 * * *" 
+    - cron: '5 0 * * *'
   workflow_dispatch:
-
+concurrency:
+  group: profile-contribution-arcade
+  cancel-in-progress: false
+permissions:
+  contents: write
 jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    permissions:
-      contents: write  # This is the crucial fix for the "0s" failure
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
       - uses: Platane/snk@v3
         id: snake-gif
         with:
@@ -20,9 +21,5 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish Snake without overwriting Pac-Man
+        run: bash scripts/publish_contribution_arcade.sh snake

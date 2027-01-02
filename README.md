@@ -4,6 +4,11 @@
   <img src="./assets/neural-identity.gif" width="100%" alt="Vivek Teja Ravula — AI-focused CSE student and full-stack developer; original 3D neural sculpture"/>
 </p>
 
+<!-- profile-refinement-v1 -->
+<p align="center">
+  <a href="#engineering-lab">Engineering Lab</a> · <a href="#featured-projects">Projects</a> · <a href="#tech-stack">Tech Stack</a> · <a href="#certifications">Achievements</a> · <a href="#activity-city">Activity City</a> · <a href="#evolution-timeline">Timeline</a> · <a href="#connect">Connect</a>
+</p>
+
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=30&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=AI+Engineer;Full+Stack+Developer;Generative+AI+Explorer;Building+Intelligent+Software;Always+Learning+Something+New"/>
 
 <img src="https://komarev.com/ghpvc/?username=vivekteja0308-007&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
@@ -14,6 +19,8 @@
 <div align="center">
 
 <img src="./banner.png" width="100%" alt="Vivek Teja Banner"/>
+
+</div>
 
 ---
 
@@ -62,6 +69,8 @@ Currently, I'm focused on developing AI-driven products, mastering advanced Data
 
 > *"Building intelligent software that creates real-world impact."*
 
+<a name="engineering-lab"></a>
+
 # 🧪 Engineering Intelligence Lab
 
 <p align="center">
@@ -71,6 +80,8 @@ Currently, I'm focused on developing AI-driven products, mastering advanced Data
 <sub>Illustrative engineering models; project evidence is identified in each exhibit.</sub>
 
 [NEXA — documented project](https://github.com/vivekteja0308-007/nexa-ai) · [DSA — public practice code](https://github.com/vivekteja0308-007/leetcode-dsa-practice)
+
+<a name="featured-projects"></a>
 
 # 🚀 Featured Projects
 
@@ -83,7 +94,9 @@ Currently, I'm focused on developing AI-driven products, mastering advanced Data
 
 An AI-powered mood companion that provides intelligent emotional support, personalized insights, and an engaging user experience through modern AI technologies.
 
-**Highlights**
+**Planned highlights**
+
+<sub>Public repository: project placeholder; implementation not verified.</sub>
 
 - 🤖 AI-powered conversations
 - 📊 Mood analytics
@@ -99,7 +112,9 @@ An AI-powered mood companion that provides intelligent emotional support, person
 
 A next-generation autonomous multi-agent AI system where specialized AI agents collaborate to solve complex problems and assist in intelligent decision-making.
 
-**Highlights**
+**Design highlights**
+
+[Public project README](https://github.com/vivekteja0308-007/nexa-ai)
 
 - 🧩 Multi-Agent Architecture
 - 🧠 LLM Integration
@@ -119,7 +134,9 @@ A next-generation autonomous multi-agent AI system where specialized AI agents c
 
 An AI research project that predicts solar flare activity using Aditya-L1 X-ray observations and deep learning models for space-weather forecasting.
 
-**Highlights**
+**Research focus**
+
+<sub>Profile-listed research direction; public implementation not verified.</sub>
 
 - 🌞 Space AI
 - 📈 Time-Series Forecasting
@@ -135,7 +152,9 @@ An AI research project that predicts solar flare activity using Aditya-L1 X-ray 
 
 A collection of optimized Data Structures & Algorithms implementations emphasizing clean code, performance, and competitive programming techniques.
 
-**Highlights**
+**Practice focus**
+
+[Public practice repository](https://github.com/vivekteja0308-007/leetcode-dsa-practice)
 
 - 💯 Efficient Algorithms
 - ⚙️ Optimization
@@ -147,6 +166,8 @@ A collection of optimized Data Structures & Algorithms implementations emphasizi
 
 </tr>
 </table>
+
+<a name="tech-stack"></a>
 
 # 💻 Tech Stack
 
@@ -190,6 +211,8 @@ A collection of optimized Data Structures & Algorithms implementations emphasizi
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
+<a name="certifications"></a>
+
 # 🏅 Certifications & Achievements
 
 ### 🎓 Professional Certifications
@@ -215,13 +238,17 @@ A collection of optimized Data Structures & Algorithms implementations emphasizi
 <br>⚡ Strong focus on scalable software engineering and algorithm optimization.
 <br>🌍 Active participant in hackathons, technical events, and open-source initiatives.
 
+<a name="github-analytics"></a>
+
 # 📊 GitHub Analytics
+
+<sub>These live cards use external providers. The [GitHub profile](https://github.com/vivekteja0308-007) remains the source of record if a provider is unavailable.</sub>
 
 <div align="center">
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vivekteja0308-007&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=vivekteja0308-007&theme=tokyonight&hide_border=true"/>
+<img height="180em" src="https://streak-stats.demolab.com/?user=vivekteja0308-007&theme=tokyonight&hide_border=true"/>
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekteja0308-007&layout=compact&theme=tokyonight&hide_border=true"/>
 
@@ -255,6 +282,8 @@ A collection of optimized Data Structures & Algorithms implementations emphasizi
 </div>
 
 
+<a name="activity-city"></a>
+
 # 🏙️ Engineering Activity City
 
 <p align="center">
@@ -273,6 +302,8 @@ A collection of optimized Data Structures & Algorithms implementations emphasizi
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vivekteja0308-007&theme=tokyonight"/>
 </p>
 
+<a name="evolution-timeline"></a>
+
 # 🧬 Evolution Timeline
 
 <p align="center">
@@ -283,7 +314,11 @@ A collection of optimized Data Structures & Algorithms implementations emphasizi
 
 [NEXA](https://github.com/vivekteja0308-007/nexa-ai/commit/6eae61dc00ae2ebde903f821b499df93af0993c9) · [DSA Practice](https://github.com/vivekteja0308-007/leetcode-dsa-practice/commit/450b21b49f6e0fda4bb672d366de084cc12feb9d) · [Portfolio](https://github.com/vivekteja0308-007/vivekteja0308-007.github.io/commit/e9507afeaaae68fbfc018b20afdc02125acc2205) · [YouTube Engine](https://github.com/vivekteja0308-007/YouTube-Automation-Engine/commit/bd3a01e5a6d9833753dac4a06f5f63c34e7c896c) · [Achievement Vault](https://github.com/vivekteja0308-007/vivekteja0308-007.github.io/commit/3dac5bc0dd59d9f70a4eed0cfbc2001b69f7ff18) · [Activity City](https://github.com/vivekteja0308-007/vivekteja0308-007/commit/e8beae96b9bdf3d54b84f761cac1ef28bb402e90)
 
-# 🗺️ 2026 Roadmap
+<a name="roadmap"></a>
+
+# 🗺️ 2027 Roadmap
+
+<sub>Original 2026 targets carried forward for review. Completion status should be confirmed before marking any goal complete.</sub>
 
 <table>
 <tr>
@@ -301,14 +336,14 @@ A collection of optimized Data Structures & Algorithms implementations emphasizi
 
 <td width="50%">
 
-### 🎯 2026 Goals
+### 🎯 Goals to review and continue
 
-- ✅ Launch MindMate v1.0
-- ✅ Complete NEXA MVP
-- ✅ Publish Solar Flare AI research
-- ✅ Earn advanced AI & Cloud certifications
-- ✅ Reach 500+ GitHub contributions
-- ✅ Build a premium developer portfolio
+- 🎯 Launch MindMate v1.0
+- 🎯 Complete NEXA MVP
+- 🎯 Publish Solar Flare AI research
+- 🎯 Earn advanced AI & Cloud certifications
+- 🎯 Reach 500+ GitHub contributions
+- 🎯 Build a premium developer portfolio
 
 </td>
 </tr>
@@ -319,6 +354,8 @@ A collection of optimized Data Structures & Algorithms implementations emphasizi
 > *"Great software isn't just code—it's solving meaningful problems with simplicity, intelligence, and impact."*
 
 I believe in writing clean, scalable, and maintainable software while continuously learning and sharing knowledge with the developer community.
+
+<a name="connect"></a>
 
 # 📬 Connect With Me
 
