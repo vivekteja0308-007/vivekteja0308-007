@@ -146,6 +146,12 @@ A collection of optimized Data Structures & Algorithms implementations emphasizi
 
 # 💻 Tech Stack
 
+<p align="center">
+  <img src="./assets/technical-intelligence-matrix.gif" width="100%" alt="Technical Intelligence Matrix: 22 technologies in six functional domains, visualized as an exploded 3D circuit-board stack"/>
+</p>
+
+<sub>Profile-listed technologies grouped by role; chips represent technologies, not proficiency scores.</sub>
+
 ### 🤖 AI & Machine Learning
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)

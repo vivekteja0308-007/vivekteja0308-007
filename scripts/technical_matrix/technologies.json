@@ -1,0 +1,8 @@
+[
+ {"category":"AI & Machine Learning","tech":["Python","TensorFlow","PyTorch","OpenCV"],"purpose":"Model development · computer vision"},
+ {"category":"Frontend","tech":["React","Next.js","HTML5","CSS3","Tailwind CSS"],"purpose":"Interfaces · web rendering · styling"},
+ {"category":"Backend","tech":["Node.js","Express","FastAPI"],"purpose":"APIs · server logic · services"},
+ {"category":"Databases","tech":["MongoDB","PostgreSQL","MySQL"],"purpose":"Document & relational data storage"},
+ {"category":"Cloud & DevOps","tech":["AWS","Google Cloud","Docker","GitHub Actions"],"purpose":"Deployment · containers · CI/CD"},
+ {"category":"Engineering Tools","tech":["Git","VS Code","Postman"],"purpose":"Version control · development · API testing"}
+]
