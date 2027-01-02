@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="./assets/identity-first.svg" width="100%" alt="Vivek Teja Ravula, AI-focused computer science student at Vardhaman College of Engineering; research, AI agents, human-centered AI, software and algorithms"/>
+
+</div>
+
 ## 👋 Hi, I'm Vivek Teja
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=30&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=AI+Engineer;Full+Stack+Developer;Generative+AI+Explorer;Building+Intelligent+Software;Always+Learning+Something+New"/>
@@ -9,7 +15,12 @@
 ---
 <div align="center">
 
+<details>
+<summary>Original profile banner</summary>
+
 <img src="./banner.png" width="100%" alt="Vivek Teja Banner"/>
+
+</details>
 
 ---
 
