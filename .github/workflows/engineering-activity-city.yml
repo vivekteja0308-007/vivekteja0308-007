@@ -1,0 +1,39 @@
+name: Engineering Activity City
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: engineering-activity-city-${{ github.repository }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout profile
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Generate from GitHub's contribution calendar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/engineering_activity_city.py --live --user "${{ github.repository_owner }}"
+      - name: Validate generated SVG
+        run: python3 -m unittest discover -s scripts -p 'test_engineering_activity_city.py'
+      - name: Commit refreshed assets only
+        run: |
+          git add -- assets/engineering-activity-city.svg assets/engineering-activity-city.json
+          if git diff --cached --quiet; then
+            echo "No data change."
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh Engineering Activity City'
+          git pull --rebase origin main
+          git push origin main

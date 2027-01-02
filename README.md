@@ -235,6 +235,12 @@ A collection of optimized Data Structures & Algorithms implementations emphasizi
 </div>
 
 
+# 🏙️ Engineering Activity City
+
+<p align="center">
+  <img src="./assets/engineering-activity-city.svg" width="100%" alt="Engineering Activity City: real GitHub contribution counts visualized as illuminated 3D glass towers"/>
+</p>
+
 # 📈 Contribution Graph
 
 <p align="center">
